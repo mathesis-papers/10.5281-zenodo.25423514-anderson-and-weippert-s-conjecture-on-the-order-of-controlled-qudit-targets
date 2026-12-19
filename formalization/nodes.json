@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:anderson-weippert-2024-qudit-controlled-order:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "5f96fce7d1fb35e25954e40160c2be097126744c",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/5f96fce7d1fb35e25954e40160c2be097126744c/D5/S3/Quantum/Algebra/AndersonWeippertQuditControlledOrder.lean#L209"
+      },
+      "lineage": "collected:anderson-weippert-2024-qudit-controlled-order:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "anderson-weippert-2024-qudit-controlled-order",
+      "scope": "in_scope",
+      "statement": "Let $p$ be prime, $n\\geq0$, $d\\geq1$, and $U$ be unitary on $n$ target qudits of local dimension $p$. If $C_d(U)\\in\\mathcal C_k$ for $k\\geq1$, then\n\\[\n  U^{p^{M}}=I,\\qquad M=\\max\\{0,\\lfloor k/(p-1)\\rfloor-d+1\\}.\n\\]\nThis bound is attained by scalar targets. More precisely, a scalar target $U=\\alpha I$ with $\\alpha$ of order $p^m$, $m\\geq1$, gives least level $(m+d-1)(p-1)$ on any target register. The identity target has least level $1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Anderson and Weippert's conjecture on the order of controlled-qudit targets",
+      "toolchain": null,
+      "version": 2,
+      "work": "anderson-weippert-2024-qudit-controlled-order"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:anderson-weippert-2024-qudit-controlled-order:2:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "5f96fce7d1fb35e25954e40160c2be097126744c",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/5f96fce7d1fb35e25954e40160c2be097126744c/D5/S3/Quantum/Algebra/AndersonWeippertQuditControlledOrder.lean#L209"
+      },
+      "lineage": "collected:anderson-weippert-2024-qudit-controlled-order:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "anderson-weippert-2024-qudit-controlled-order",
+      "scope": "in_scope",
+      "statement": "For $r\\geq1$, the entries of the $r$th cyclic difference of a point indicator on $\\mathbb Z/p\\mathbb Z$ have gcd $p^{\\lfloor(r-1)/(p-1)\\rfloor}$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Anderson and Weippert's conjecture on the order of controlled-qudit targets",
+      "toolchain": null,
+      "version": 2,
+      "work": "anderson-weippert-2024-qudit-controlled-order"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:anderson-weippert-2024-qudit-controlled-order:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "5f96fce7d1fb35e25954e40160c2be097126744c",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/5f96fce7d1fb35e25954e40160c2be097126744c/D5/S3/Quantum/Algebra/AndersonWeippertQuditControlledOrder.lean#L209"
+      },
+      "lineage": "collected:anderson-weippert-2024-qudit-controlled-order:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "anderson-weippert-2024-qudit-controlled-order",
+      "scope": "in_scope",
+      "statement": "If the one-control gate $C(U)$ lies in a finite Clifford level at prime local dimension $p$, the full target order is $p^m$ for some integer $m\\geq0$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Anderson and Weippert's conjecture on the order of controlled-qudit targets",
+      "toolchain": null,
+      "version": 2,
+      "work": "anderson-weippert-2024-qudit-controlled-order"
+    }
+  ]
+}

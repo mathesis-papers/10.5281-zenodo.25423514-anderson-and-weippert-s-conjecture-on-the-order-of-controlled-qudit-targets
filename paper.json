@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 75496,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "192a12439a927982bb43026663bf1fdb0c23d1727f094ff691e3fd4bb91dfb2d",
+      "sha256": "192a12439a927982bb43026663bf1fdb0c23d1727f094ff691e3fd4bb91dfb2d"
+    },
+    "source": {
+      "bytes": 7794,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "6dd3b0d96f58aaa6f46494f1ecb681ae902a337b43bf81956098a96856288ef0",
+      "sha256": "6dd3b0d96f58aaa6f46494f1ecb681ae902a337b43bf81956098a96856288ef0"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We prove Anderson and Weippert's conjecture (Section 4, page 7) that a single-active-block controlled gate at prime local dimension p can lie in the Clifford hierarchy only if its target has prime-power order, by computing the exact gcd of the coefficients of iterated control-shift commutators. With d ≥ 1 control qudits and one active computational basis state, level k forces the full target order to divide p^max(0,floor(k/(p−1))−d+1). Scalar targets attain this bound at every level.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "5f96fce7d1fb35e25954e40160c2be097126744c",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/5f96fce7d1fb35e25954e40160c2be097126744c/D5/S3/Quantum/Algebra/AndersonWeippertQuditControlledOrder.lean#L209"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 75496,
+      "sha256": "192a12439a927982bb43026663bf1fdb0c23d1727f094ff691e3fd4bb91dfb2d",
+      "url": "/api/v1/collected-papers/anderson-weippert-2024-qudit-controlled-order/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T17:01:22.905354675Z",
+    "record": "anderson-weippert-2024-qudit-controlled-order",
+    "repository_name": "10.5281-zenodo.25423514-anderson-and-weippert-s-conjecture-on-the-order-of-controlled-qudit-targets",
+    "source": {
+      "bytes": 7794,
+      "sha256": "6dd3b0d96f58aaa6f46494f1ecb681ae902a337b43bf81956098a96856288ef0",
+      "url": "/api/v1/collected-papers/anderson-weippert-2024-qudit-controlled-order/files/source?version=2"
+    },
+    "title": "Anderson and Weippert's conjecture on the order of controlled-qudit targets",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T17:01:22.905354675Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "anderson-weippert-2024-qudit-controlled-order"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "anderson-weippert-2024-qudit-controlled-order",
+  "revision": 2,
+  "problem_ids": ["anderson-weippert-2024-qudit-controlled-order"],
+  "topic": "Sharp full target orders for single-active-block gates in the prime-dimensional Clifford hierarchy",
+  "title": "Anderson and Weippert's conjecture on the order of controlled-qudit targets",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We prove Anderson and Weippert's conjecture (Section 4, page 7) that a single-active-block controlled gate at prime local dimension p can lie in the Clifford hierarchy only if its target has prime-power order, by computing the exact gcd of the coefficients of iterated control-shift commutators. With d ≥ 1 control qudits and one active computational basis state, level k forces the full target order to divide p^max(0,floor(k/(p−1))−d+1). Scalar targets attain this bound at every level.",
+  "summary": "AndersonWeippertQuditControlledOrder.result in Lean proves the one-control prime-power order corollary. Written proofs establish the sharp order bound, scalar equality, the cyclic gcd, and the block conditions. The finite checker confirms 192 cyclic profiles and 512 mixed minima with exact integers.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/5f96fce7d1fb35e25954e40160c2be097126744c/D5/S3/Quantum/Algebra/AndersonWeippertQuditControlledOrder.lean#L209"
+}
