@@ -5,13 +5,15 @@
 We prove Anderson and Weippert's conjecture (Section 4, page 7) that a single-active-block controlled gate at prime local dimension p can lie in the Clifford hierarchy only if its target has prime-power order, by computing the exact gcd of the coefficients of iterated control-shift commutators. With d ≥ 1 control qudits and one active computational basis state, level k forces the full target order to divide p^max(0,floor(k/(p−1))−d+1). Scalar targets attain this bound at every level.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25423515](https://doi.org/10.5281/zenodo.25423515)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25423514](https://doi.org/10.5281/zenodo.25423514)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [anderson-weippert-2024-qudit-controlled-order](https://mathesis-omega-research.apps.chrono-ai.fun/papers/anderson-weippert-2024-qudit-controlled-order?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Anderson and Weippert's conjecture on the order of controlled-qudit targets. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/anderson-weippert-2024-qudit-controlled-order?version=2
+Haobo Ma, Wenlin Zhang (2026). Anderson and Weippert's conjecture on the order of controlled-qudit targets. Mathesis, version 2. https://doi.org/10.5281/zenodo.25423515
 
 ## Statement progress
 
